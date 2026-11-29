@@ -242,6 +242,9 @@
     transition:border-color .18s ease,color .18s ease;
   }
   .more:hover{border-color:var(--ink);}
+  .more:focus-visible,a:focus-visible,button:focus-visible,input:focus-visible,[tabindex]:focus-visible{
+    outline:2px solid var(--sage);outline-offset:3px;border-radius:4px;
+  }
 
   /* 빈 상태 */
   .empty{
@@ -288,8 +291,8 @@
     .desc{font-size:14px;}
     .grid{grid-template-columns:repeat(2,1fr);gap:18px;}
     .card{grid-template-columns:1fr;grid-template-rows:auto 1fr;}
-    .card-media{aspect-ratio:4 / 3;}
-    .ph svg{width:42px;height:42px;}
+    .card-media{aspect-ratio:16 / 10;}
+    .ph svg{width:50px;height:50px;}
     .badge-code{left:10px;top:10px;font-size:11px;padding:4px 7px;}
     .badge-rank{right:10px;top:10px;font-size:9px;padding:5px 7px;}
     .card-body{padding:16px 18px 15px;}
