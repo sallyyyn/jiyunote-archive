@@ -196,7 +196,6 @@
   .ph[data-cat="kitchen"]{background:linear-gradient(140deg,#EBEAE1,#D2D8C8);}
   .ph[data-cat="appliance"]{background:linear-gradient(140deg,#ECE8E1,#D5CDC3);}
   .ph[data-cat="tips"]{background:linear-gradient(140deg,#F1E8DF,#DFC9B6);}
-  .ph[data-cat="digital"]{background:linear-gradient(140deg,#E6EAF2,#C9D2E5);}
   .ph svg{width:34px;height:34px;color:var(--ink);opacity:.26;}
   .card-media img{
     position:absolute;inset:0;width:100%;height:100%;object-fit:cover;
@@ -406,24 +405,15 @@
       { id: 'storage', label: '수납·정리' },
       { id: 'kitchen', label: '주방' },
       { id: 'appliance', label: '생활가전' },
-      { id: 'tips', label: '살림꿀템' },
-      { id: 'digital', label: '전자책·플래너' }
+      { id: 'tips', label: '살림꿀템' }
     ],
-    notice: '이 페이지의 상품 링크는 쿠팡파트너스·네이버 쇼핑커넥트 등 제휴 프로그램을 통해 제공되며, 지유노트는 구매가 이루어질 경우 일정액의 수수료를 지급받습니다. 수수료는 상품 가격에 포함되지 않으며 구매자에게 추가 부담이 되지 않습니다. 지유가 직접 만든 디지털 상품은 제휴 프로그램이 아닌 자체 판매 링크(Gumroad)로 연결됩니다.',
+    notice: '이 페이지의 상품 링크는 쿠팡파트너스·네이버 쇼핑커넥트 등 제휴 프로그램을 통해 제공되며, 지유노트는 구매가 이루어질 경우 일정액의 수수료를 지급받습니다. 수수료는 상품 가격에 포함되지 않으며 구매자에게 추가 부담이 되지 않습니다.',
     colophon: 'CURATED BY JIYU · SEOUL'
   };
 
   var FALLBACK_ITEMS = {
     updated: '2026-11-29',
     items: [
-      {
-        code: '006', name: '12월 스터디 플래너 · 2026 A4 PDF 16p',
-        hook: '하루에 알 하나씩 깨며 12월을 채우는 16페이지 A4 PDF. 리뷰 → 과제 → 한 걸음 더, 3단계 데일리 카드로 매일 조금씩.',
-        keywords: ['플래너', '스터디플래너', '12월', '12월플래너', 'PDF', '전자책', '디지털', '공부', '계획표', '달력', 'hatch', 'december', 'planner', 'study', 'gumroad'],
-        category: 'digital', price: '$3', rank: 1, featured: true, date: '2026-11-29',
-        url: 'https://youji63.gumroad.com/l/december-hatch-planner-2026',
-        image: 'https://sallyyyn.github.io/jiyunote-archive/data/img/december-planner.jpg'
-      },
       {
         code: '001', name: '무타공 3단 서랍형 수납장',
         hook: '못 없이 벽에 붙이는 슬라이드 수납. 좁은 원룸의 세로 공간을 그대로 씁니다.',
@@ -472,8 +462,7 @@
     storage: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3.8" width="16" height="16.4" rx="2.2"/><path d="M4 9.3h16M4 14.7h16"/><path d="M13.2 6.6h3.2M13.2 12h3.2M13.2 17.4h3.2"/></svg>',
     kitchen: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.6 8.4h10.8v7.2a3.4 3.4 0 0 1-3.4 3.4H8a3.4 3.4 0 0 1-3.4-3.4z"/><path d="M15.4 10.2h2.1a2.4 2.4 0 0 1 0 4.8h-2.1"/><path d="M7.2 5.4h5.6"/></svg>',
     appliance: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.8" y="3.8" width="16.4" height="16.4" rx="5"/><path d="M12.9 8.2 9.4 13.1h2.6l-.9 3.3 3.5-4.9h-2.6z"/></svg>',
-    tips: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.4 3.9l1.7 4.8 4.8 1.7-4.8 1.7-1.7 4.8-1.7-4.8L3.9 10.4l4.8-1.7z"/><path d="M17.6 14.6l.8 2.2 2.2.8-2.2.8-.8 2.2-.8-2.2-2.2-.8 2.2-.8z"/></svg>',
-    digital: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.4 3.6h8.1l3.5 3.5v13.3H6.4z"/><path d="M14.3 3.9v3.6h3.5"/><path d="M9.2 11.8h6M9.2 14.8h6M9.2 8.8h2.4"/></svg>'
+    tips: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.4 3.9l1.7 4.8 4.8 1.7-4.8 1.7-1.7 4.8-1.7-4.8L3.9 10.4l4.8-1.7z"/><path d="M17.6 14.6l.8 2.2 2.2.8-2.2.8-.8 2.2-.8-2.2-2.2-.8 2.2-.8z"/></svg>'
   };
 
   var state = { q: '', sort: 'rank', cat: 'all', items: [], config: FALLBACK_CONFIG };
@@ -549,8 +538,6 @@
     });
 
     list.sort(function (a, b) {
-      var fa = a.featured ? 0 : 1, fb = b.featured ? 0 : 1;
-      if (fa !== fb) return fa - fb;
       if (state.sort === 'new') {
         var da = String(a.date || ''), db = String(b.date || '');
         if (da !== db) return db.localeCompare(da);
@@ -593,7 +580,7 @@
     media.appendChild(el('span', 'badge-code', '#' + code));
 
     var rank = Number(item.rank);
-    if (rank && rank <= 3 && !item.featured) {
+    if (rank && rank <= 3) {
       var rb = el('span', 'badge-rank' , 'BEST ' + rank);
       if (rank === 1) rb.className = 'badge-rank is-top';
       media.appendChild(rb);
