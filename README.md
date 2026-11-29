@@ -1,6 +1,6 @@
 # 📓 지유노트 아카이브 · JIYU NOTE ARCHIVE
 
-정보 · 리빙 큐레이션 프로필 링크 페이지입니다. 숏폼(네이버 클립·인스타·스레드)과 블로그에서
+정보 · 리빙 큐레이션 프로필 링크 페이지입니다. 숏폼(인스타그램·스레드)과 블로그(티스토리·네이버 블로그)에서
 "프로필에서 001번 검색하세요"로 안내한 상품을 코드 하나로 다시 찾을 수 있게 모아 둡니다.
 
 - 공개 주소: **https://sallyyyn.github.io/jiyunote-archive/**
@@ -59,9 +59,9 @@ jiyunote-archive/
 ```json
 "channels": [
   { "label": "티스토리", "url": "https://jiyunote.tistory.com/" },
-  { "label": "인스타", "url": "" },
-  { "label": "스레드", "url": "" },
-  { "label": "네이버 클립", "url": "" }
+  { "label": "네이버 블로그", "url": "https://blog.naver.com/dmseldckseld" },
+  { "label": "인스타그램", "url": "https://www.instagram.com/pass_one27/" },
+  { "label": "스레드", "url": "https://www.threads.com/@pass_one27" }
 ]
 ```
 
