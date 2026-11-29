@@ -2,6 +2,19 @@
   "updated": "2026-11-29",
   "items": [
     {
+      "code": "006",
+      "name": "12월 스터디 플래너 · 2026 A4 PDF 16p",
+      "hook": "하루에 알 하나씩 깨며 12월을 채우는 16페이지 A4 PDF. 리뷰 → 과제 → 한 걸음 더, 3단계 데일리 카드로 매일 조금씩.",
+      "keywords": ["플래너", "스터디플래너", "12월", "12월플래너", "PDF", "전자책", "디지털", "공부", "계획표", "달력", "hatch", "december", "planner", "study", "gumroad"],
+      "category": "digital",
+      "price": "$3",
+      "rank": 1,
+      "featured": true,
+      "date": "2026-11-29",
+      "url": "https://youji63.gumroad.com/l/december-hatch-planner-2026",
+      "image": "https://sallyyyn.github.io/jiyunote-archive/data/img/december-planner.jpg"
+    },
+    {
       "code": "001",
       "name": "무타공 3단 서랍형 수납장",
       "hook": "못 없이 벽에 붙이는 슬라이드 수납. 좁은 원룸의 세로 공간을 그대로 씁니다.",
