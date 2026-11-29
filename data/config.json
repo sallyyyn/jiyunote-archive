@@ -9,8 +9,8 @@
   "channels": [
     { "label": "티스토리", "url": "https://jiyunote.tistory.com/" },
     { "label": "네이버 블로그", "url": "https://blog.naver.com/dmseldckseld" },
-    { "label": "인스타그램", "url": "https://www.instagram.com/pass_one27/" },
-    { "label": "스레드", "url": "https://www.threads.com/@pass_one27" }
+    { "label": "인스타그램", "url": "https://www.instagram.com/jiyu.dailylog/" },
+    { "label": "스레드", "url": "https://www.threads.com/@jiyu.dailylog" }
   ],
   "categories": [
     { "id": "all", "label": "전체" },
