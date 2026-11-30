@@ -2,8 +2,8 @@
   "brand": {
     "title": "지유노트 아카이브",
     "latin": "JIYU NOTE ARCHIVE",
-    "tagline": "정보 · 리빙 큐레이션 아카이브",
-    "description": "직접 확인한 생활 정보와 오래 쓰는 살림템을 코드로 정리해 둡니다. 숏폼에서 본 번호를 그대로 검색해 보세요.",
+    "tagline": "2030 갓생 루틴 · 노견 케어 · 실속 소품",
+    "description": "다이어트·홈트·공부 루틴에 쓰는 물건, 13·14살 토이푸들 노견 케어템, 1~2만 원대 내 방 소품을 직접 확인한 것만 코드로 정리해 둡니다. 숏폼에서 본 번호를 그대로 검색해 보세요.",
     "issue": "ISSUE 01 · 2026.11"
   },
   "channels": [
@@ -14,10 +14,10 @@
   ],
   "categories": [
     { "id": "all", "label": "전체" },
-    { "id": "storage", "label": "수납·정리" },
-    { "id": "kitchen", "label": "주방" },
-    { "id": "appliance", "label": "생활가전" },
-    { "id": "tips", "label": "살림꿀템" }
+    { "id": "value", "label": "2030 실속템" },
+    { "id": "senior-dog", "label": "노견케어" },
+    { "id": "fitness", "label": "다이어트·홈트" },
+    { "id": "room", "label": "내방소품" }
   ],
   "notice": "이 페이지의 상품 링크는 쿠팡파트너스·네이버 쇼핑커넥트 등 제휴 프로그램을 통해 제공되며, 지유노트는 구매가 이루어질 경우 일정액의 수수료를 지급받습니다. 수수료는 상품 가격에 포함되지 않으며 구매자에게 추가 부담이 되지 않습니다.",
   "colophon": "CURATED BY JIYU · SEOUL"
